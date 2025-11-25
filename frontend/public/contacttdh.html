@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact / Appointment — TexasDentalHealth</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <header class="site-header container">
+        <h1 class="brand">TexasDentalHealth</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="abouttexasdental.html">About</a>
+            <a href="dentalservices.html">Services</a>
+            <a href="ourblog.html">Blog</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Contact / Request Appointment</h2>
+        <form id="contactForm">
+            <label>
+                Name
+                <input type="text" name="name" required />
+            </label>
+            <label>
+                Email
+                <input type="email" name="email" required />
+            </label>
+            <label>
+                Phone (optional)
+                <input type="tel" name="phone" />
+            </label>
+            <label>
+                Message / Appointment details
+                <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button type="submit" class="btn">Submit</button>
+            <div id="formStatus" aria-live="polite"></div>
+        </form>
+    </main>
+
+    <footer class="site-footer container">
+        <p>&copy; <span id="year"></span> TexasDentalHealth</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

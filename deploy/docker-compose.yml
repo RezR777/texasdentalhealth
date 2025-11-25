@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+  web:
+    build: .
+    ports:
+      - "4000:4000"
+    volumes:
+      - ./frontend/public:/app/frontend/public:ro
+      - ./frontend/data:/app/frontend/data:ro
+
+  cppservice:
+    build:
+      context: ../backend/cpp-service
+      dockerfile: Dockerfile.cpp
+    ports:
+      - "8081:8081"

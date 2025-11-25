@@ -1,0 +1,28 @@
+{
+    "services": [
+        {
+            "id": "general-dentistry",
+            "name": "General Dentistry",
+            "summary": "Exams, cleanings, fillings, and preventive care.",
+            "estimate": "$75 - $250"
+        },
+        {
+            "id": "cosmetic-dentistry",
+            "name": "Cosmetic Dentistry",
+            "summary": "Teeth whitening, veneers, smile makeovers.",
+            "estimate": "$200 - $3,000"
+        },
+        {
+            "id": "pediatric-dentistry",
+            "name": "Pediatric Dentistry",
+            "summary": "Child-friendly dental care and education.",
+            "estimate": "$50 - $200"
+        },
+        {
+            "id": "emergency-care",
+            "name": "Emergency Dental Care",
+            "summary": "Same-day urgent dental care for pain and trauma.",
+            "estimate": "$100 - $600"
+        }
+    ]
+}

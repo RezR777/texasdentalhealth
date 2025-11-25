@@ -1,0 +1,14 @@
+{
+    "name": "texasdentalhealth-node-api",
+    "version": "1.0.0",
+    "main": "server.js",
+    "license": "MIT",
+    "dependencies": {
+        "body-parser": "^1.20.0",
+        "express": "^4.18.2",
+        "express-rate-limit": "^6.7.0"
+    },
+    "scripts": {
+        "start": "node server.js"
+    }
+}
